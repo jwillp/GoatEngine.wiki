@@ -1,4 +1,3 @@
-# Game project structure
 A Game project should have the following structure:
 (Note: this is only recomended as all settings of directory structure can be customized in ge.conf)
 ```
